@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Demonstration</title>
+
+    <style>
+        /* Element Selector
+           Styles all <h2> elements */
+        h2 {
+            color: blue;
+        }
+
+        /* ID Selector
+           Styles the element with id="header" */
+        #header {
+            background-color: lightgray;
+            padding: 10px;
+        }
+
+        /* Class Selector
+           Styles all elements with class="note" */
+        .note {
+            color: green;
+            font-style: italic;
+        }
+
+        /* Universal Selector
+           Applies to every element on the page */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Group Selector
+           Styles both <h3> and <p> elements */
+        h3, p {
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="header">CSS Selectors Example</h1>
+
+    <h2>Element Selector Example</h2>
+
+    <p>This paragraph is affected by the Group Selector.</p>
+
+    <h3>This heading is also affected by the Group Selector.</h3>
+
+    <p class="note">
+        This paragraph uses the Class Selector.
+    </p>
+
+    <div>
+        The Universal Selector applies the font to all elements.
+    </div>
+
+</body>
+</html>
